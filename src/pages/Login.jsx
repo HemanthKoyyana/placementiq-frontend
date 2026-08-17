@@ -24,7 +24,7 @@ function Login() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:8080/api/users/login",
+        "https://placementiq-backend-production.up.railway.app/api/users/login",
         {
           method: "POST",
           headers: {

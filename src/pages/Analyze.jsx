@@ -92,7 +92,7 @@ function Analyze() {
       console.log("Resume:", resume.name);
 
       const response = await fetch(
-        "http://localhost:8080/api/resume/analyze",
+        "https://placementiq-backend-production.up.railway.app/api/resume/analyze",
         {
           method: "POST",
           body: formData,

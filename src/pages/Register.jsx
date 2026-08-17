@@ -38,7 +38,7 @@ function Register() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:8080/api/users/register",
+       "https://placementiq-backend-production.up.railway.app/api/users/register",
         {
           method: "POST",
           headers: {
